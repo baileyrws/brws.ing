@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | brws.ing</title>
+  <meta name="description" content="Projects by Bailey Richelle Woodhead-Smith: the Side B Records and Bar website, an address book database, and this portfolio.">
+  <meta name="author" content="Bailey Richelle Woodhead-Smith">
+  <meta name="rating" content="general">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/custom.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-md navbarBrws">
+    <div class="container">
+      <a class="navLogo" href="index.html">brws.ing<span class="navCursor" aria-hidden="true"></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container mt-5">
+    <h1>Projects</h1>
+    <p class="fs-5">What I've built so far, what I used, and what I learned along the way.</p>
+
+    <div class="card cardBrws mt-4">
+      <div class="row g-0">
+        <div class="col-md-5">
+          <img class="img-fluid" src="images/sideBHome.png" width="464" height="257" alt="The About page of the Side B Records and Bar website, with the Side B logo and the shop's story on a cream page with a teal border">
+        </div>
+        <div class="col-md-7">
+          <div class="card-body p-4">
+            <h2 class="h3">Side B Records &amp; Bar</h2>
+            <p class="smallLabel">HTML &middot; CSS</p>
+            <p>A website for a made-up record shop and bar on Union Street in Sackville. It has a home page, a records page and an about page that tells the shop's story and shows how a used record ends up on the shelves. I built it for a Holland College class and gave it a retro print look in teal, cream and burnt orange.</p>
+            <p class="mb-0"><strong>What I learned:</strong> a few choices can carry a whole site. One colour palette, two fonts and a logo made separate pages feel like the same shop. I also used photos of my own records instead of stock images.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card cardBrws mt-4"><div class="card-body p-4">
+      <h2 class="h3">Address book database</h2>
+      <p class="smallLabel">MySQL &middot; PHP &middot; HTML</p>
+      <p>An address book that stores clients in a MySQL table and lets you add them through a web form, written in PHP. I built it for a Holland College database topic.</p>
+      <p class="mb-0"><strong>What I learned:</strong> the form and the table have to agree about who creates the ID. I set the ID column to auto increment without noticing that the insert form had its own ID field. I turned auto increment back off so the form and the table matched.</p>
+    </div></div>
+
+    <div class="card cardBrws mt-4"><div class="card-body p-4">
+      <h2 class="h3">brws.ing</h2>
+      <p class="smallLabel">HTML &middot; CSS &middot; Bootstrap 5.3 &middot; GitHub Pages</p>
+      <p>This site. It started as a class assignment, and now it is where my work and my resume live. It has five pages, a contact form and a few custom styles on top of Bootstrap.</p>
+      <p class="mb-0"><strong>What I learned:</strong> how to publish a site on GitHub Pages under my own domain. I'll add more projects here as the program goes on.</p>
+    </div></div>
+  </main>
+
+  <footer class="siteFooter">
+    <div class="container">
+      &copy; 2026 Bailey Richelle Woodhead-Smith &middot; brws.ing
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+/* custom.css for brws.ing
+   Loads after Bootstrap, so these rules win. */
+
+/* 1. Colours: the site colours, used on every page. */
+:root {
+  --brwsAccent: #A94E2B;
+  --brwsAccentDark: #8C3F22;
+  --brwsCard: #FBF8F2;
+  --brwsLine: #D8CFC0;
+  --bs-body-bg: #F4EFE6;
+  --bs-body-color: #2A2622;
+  --bs-heading-color: #2A2622;
+  --bs-link-color: #A94E2B;
+  --bs-link-color-rgb: 169, 78, 43;
+  --bs-link-hover-color: #2A2622;
+  --bs-link-hover-color-rgb: 42, 38, 34;
+  --bs-secondary-color: #6B6259;
+}
+
+/* 2. Body text: bigger and easier to read, every page. */
+body {
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+/* 3. Headings: serif font, every page. */
+h1, h2, h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: 500;
+}
+
+/* 4. Navbar: page colour with a thin line, every page. */
+.navbarBrws {
+  background: var(--bs-body-bg);
+  border-bottom: 1px solid var(--brwsLine);
+}
+.navbarBrws .nav-link.active {
+  color: var(--brwsAccent);
+  font-weight: 600;
+}
+
+/* 5. Logo: brws.ing in a monospace font, in the navbar. */
+.navLogo {
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #2A2622;
+  text-decoration: none;
+}
+
+/* 6. Hero: the intro section, home page only. */
+.heroSection {
+  padding: 3.5rem 0 0;
+  border-bottom: 2px solid #2A2622;
+}
+.heroSection h1 {
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  line-height: 1.05;
+}
+
+/* 7. Main button: terracotta instead of blue. */
+.btnBrws {
+  background: var(--brwsAccent);
+  border-color: var(--brwsAccent);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+.btnBrws:hover {
+  background: var(--brwsAccentDark);
+  border-color: var(--brwsAccentDark);
+  color: #FFFFFF;
+}
+
+/* 8. Outline button: dark border, used beside the main button. */
+.btnBrwsOutline {
+  background: transparent;
+  border: 2px solid #2A2622;
+  color: #2A2622;
+  font-weight: 600;
+}
+.btnBrwsOutline:hover {
+  background: #2A2622;
+  color: #F4EFE6;
+}
+
+/* 9. Cards: cream boxes with a soft border. */
+.cardBrws {
+  background: var(--brwsCard);
+  border: 1px solid var(--brwsLine);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+/* 10. Small labels: small grey capital letters. */
+.smallLabel {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6B6259;
+}
+
+/* 11. Skills table: styled table on the resume page. */
+.skillsTable {
+  background: var(--brwsCard);
+  border: 1px solid var(--brwsLine);
+}
+.skillsTable th {
+  background: #EDE4D3;
+}
+
+/* 12. Headshot: size limit and position on the hero line. */
+.heroPhoto {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto;
+}
+@media (min-width: 768px) {
+  .heroPhoto {
+    margin-right: 0;
+  }
+}
+
+/* 13. Clue answer: dark box on the About page. */
+.clueAnswer {
+  background: #2A2622;
+  color: #F4EFE6;
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+}
+
+/* 14. Form fields: terracotta glow when you click a field. */
+.formBrws .form-control:focus {
+  border-color: var(--brwsAccent);
+  box-shadow: 0 0 0 0.2rem rgba(169, 78, 43, 0.25);
+}
+
+/* 15. Footer: thin line and small grey text. */
+.siteFooter {
+  border-top: 1px solid var(--brwsLine);
+  margin-top: 4rem;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+  color: #6B6259;
+}
+
+/* 16. Page width: no wider than 1140px on big screens. */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+/* 17. Cursors: a still block after the logo, and a blinking block in the hero. The blinking stops if the visitor has animations turned off. */
+.navCursor,
+.heroCursor {
+  display: inline-block;
+  background: #C8643B;
+  vertical-align: text-bottom;
+}
+.navCursor {
+  width: 0.55em;
+  height: 1.1em;
+  margin-left: 0.15em;
+}
+.heroCursor {
+  width: 0.4em;
+  height: 0.85em;
+  margin-left: 0.12em;
+  animation: cursorBlink 1s steps(1) infinite;
+}
+@keyframes cursorBlink {
+  50% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .heroCursor {
+    animation: none;
+  }
+}
+
+/* 18. Carousel arrows: dark round buttons so they show on light photos. */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(42, 38, 34, 0.7);
+  background-size: 55%;
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  opacity: 1;
+}

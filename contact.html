@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | brws.ing</title>
+  <meta name="description" content="Contact Bailey Richelle Woodhead-Smith, a Computer Information Systems student in Sackville, NB, about QA and junior developer roles.">
+  <meta name="author" content="Bailey Richelle Woodhead-Smith">
+  <meta name="rating" content="general">
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/custom.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-md navbarBrws">
+    <div class="container">
+      <a class="navLogo" href="index.html">brws.ing<span class="navCursor" aria-hidden="true"></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container mt-5">
+    <h1>Contact</h1>
+    <p class="fs-5">If you're hiring for QA or a junior developer, or you just want to say hello, send me a message.</p>
+    <div class="row g-4 mt-1">
+      <div class="col-lg-7">
+        <form class="formBrws" action="https://formspree.io/f/mbgylvro" method="POST">
+          <div class="mb-3">
+            <label class="form-label" for="contactName">Your name</label>
+            <input class="form-control" type="text" id="contactName" name="name" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="contactEmail">Your email</label>
+            <input class="form-control" type="email" id="contactEmail" name="email" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="contactMessage">Message</label>
+            <textarea class="form-control" id="contactMessage" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn btnBrws" type="submit">Send message</button>
+        </form>
+      </div>
+      <div class="col-lg-5">
+        <div class="card cardBrws"><div class="card-body p-4">
+          <p class="smallLabel mb-1">LinkedIn</p>
+          <p><a href="https://www.linkedin.com/in/baileyrws">linkedin.com/in/baileyrws</a></p>
+          <p class="smallLabel mb-1">GitHub</p>
+          <p><a href="https://github.com/Baileyrws">github.com/Baileyrws</a></p>
+          <p class="smallLabel mb-1">Based in</p>
+          <p class="mb-0">Sackville, NB</p>
+        </div></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="siteFooter">
+    <div class="container">
+      &copy; 2026 Bailey Richelle Woodhead-Smith &middot; brws.ing
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
